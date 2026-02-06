@@ -1,3 +1,18 @@
+## 🔗 Related Repositories
+
+This project is designed to work alongside the Raspberry Pi–hosted control center:
+
+- **Raspberry Pi Flask Control Center**  
+  https://github.com/Auusty/Raspberry-Pi-Flask-Control-Center
+
+The Raspberry Pi UI sends authenticated requests to this PC listener to:
+- Launch applications
+- Control Discord (voice & text)
+- Start Steam games
+- Open websites
+- Receive files from the Pi
+
+
 # 🖥️ PC Listener for Raspberry Pi Flask Control Center
 
 This project is the **Windows PC companion service** for the Raspberry Pi Flask Control Center.
